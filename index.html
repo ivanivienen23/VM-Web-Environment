@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web VM Environment - P2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Web VM Environment (P2)</h1>
+  <p>Basado en mi anterior Práctica</p>
+
+  <div class="container">
+
+    <div class="columna-editor">
+      <h3>Programa</h3>
+      <textarea id="editor" rows="20" placeholder="Escribe tu código aquí. Ej:
+APILAR 10
+APILAR 20
+SUMAR
+IMPRIMIR
+..."></textarea>
+      <div class="controles">
+        <button id="btn-ejecutar">Ejecutar</button>
+        <button id="btn-reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="columna-estado">
+      
+      <div class="panel">
+        <h3>Pila</h3>
+        <div id="display-pila" class="display"></div>
+      </div>
+      
+      <div class="panel">
+        <h3>Registros</h3>
+        <div id="display-registros" class="display"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Salida (IMPRIMIR)</h3>
+        <div id="display-salida" class="display output"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="vm.js"></script>   <script src="app.js"></script>  </body>
+</html>
